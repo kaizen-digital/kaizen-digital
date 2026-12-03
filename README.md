@@ -19,6 +19,18 @@ No ads, no tracking, no accounts. Download them from **[kaizen-android-apps](htt
 | [Kaizen Hi-Fi](https://github.com/kaizen-digital/kaizen-android-apps/releases/tag/kaizen-hifi-v1.1) | A music player with bit-perfect USB DAC output |
 | [Kaizen Vault](https://github.com/kaizen-digital/kaizen-android-apps/releases/tag/kaizen-vault-v1.0.2) | Crack the safe by feel |
 
+#### 💻 Free Mac apps and games
+
+Same rules: no ads, no tracking, no accounts. Download them from **[kaizen-mac-apps](https://github.com/kaizen-digital/kaizen-mac-apps)**.
+
+| App | What it is |
+|---|---|
+| [Runway](https://github.com/kaizen-digital/kaizen-mac-apps/releases/tag/runway-v1.3) | A business-sim game: start a company in a spare room, run it with bots, grow it into an HQ |
+| [Kaizen Chess](https://github.com/kaizen-digital/kaizen-mac-apps/releases/tag/kaizen-chess-v1.0) | 3D chess where every capture turns into a short fight scene |
+| [Safe Cracker](https://github.com/kaizen-digital/kaizen-mac-apps/releases/tag/safe-cracker-v1.0) | Crack 10 safes by feel, with your trackpad as the dial |
+| [Kaizen Disk Map](https://github.com/kaizen-digital/kaizen-mac-apps/releases/tag/kaizen-disk-map-v1.0) | See what's filling your disk as a map, and clear caches safely |
+| [Kaizen Port Manager](https://github.com/kaizen-digital/kaizen-mac-apps/releases/tag/kaizen-port-manager-v1.0) | A menu bar app that shows every dev server on your Mac, with Open and Kill |
+
 #### 🔗 More
 
 - 🌐 [kaizendigitalmedia.co.in](https://kaizendigitalmedia.co.in): our work, plus free web apps, games and tools
