@@ -12,7 +12,7 @@ No ads, no tracking, no accounts. Download them from **[kaizen-android-apps](htt
 |---|---|
 | [Kaizen OS](https://github.com/kaizen-digital/kaizen-android-apps/releases/tag/kaizen-os-v1.3) | A home screen with big type, live tiles and your plans with photos |
 | [Kaizen OS TV](https://github.com/kaizen-digital/kaizen-android-apps/releases/tag/kaizen-os-tv-v1.3) | An ad-free home screen for Android TV and Google TV |
-| [TV Push](https://github.com/kaizen-digital/kaizen-android-apps/releases/tag/tv-push-v2.0) | Put a new home screen on your TV from your phone |
+| [TV Push](https://github.com/kaizen-digital/kaizen-android-apps/releases/tag/tv-push-v2.0) | Install any app on your TV from your phone, over Wi-Fi |
 | [Kaizen Browser](https://github.com/kaizen-digital/kaizen-android-apps/releases/tag/kaizen-browser-v1.0) | A private browser with a built-in ad and tracker blocker |
 | [Kaizen Calendar](https://github.com/kaizen-digital/kaizen-android-apps/releases/tag/kaizen-calendar-v1.0) | Your calendars as photo cards, with no internet access |
 | [Kaizen Hi-Fi](https://github.com/kaizen-digital/kaizen-android-apps/releases/tag/kaizen-hifi-v1.1) | A music player with bit-perfect USB DAC output |
