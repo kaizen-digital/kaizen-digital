@@ -11,6 +11,7 @@ No ads, no tracking, no accounts. Download them from **[kaizen-android-apps](htt
 | App | What it is |
 |---|---|
 | [Kaizen OS](https://github.com/kaizen-digital/kaizen-android-apps/releases/tag/kaizen-os-v1.3) | A home screen with big type, live tiles and your plans with photos |
+| [Inference](https://github.com/kaizen-digital/kaizen-android-apps/releases/tag/inference-v1.1) | A black or white home screen drawn in threads of light, in 245 KB |
 | [Kaizen OS TV](https://github.com/kaizen-digital/kaizen-android-apps/releases/tag/kaizen-os-tv-v1.3) | An ad-free home screen for Android TV and Google TV |
 | [Haven](https://github.com/kaizen-digital/kaizen-android-apps/releases/tag/haven-v3.0) | A calm TV home screen with Cover Flow, a sleep timer and app locks |
 | [TV Push](https://github.com/kaizen-digital/kaizen-android-apps/releases/tag/tv-push-v2.0) | Install any app on your TV from your phone, over Wi-Fi |
